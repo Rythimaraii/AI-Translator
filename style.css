@@ -1,0 +1,242 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #0f172a;
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  color: white;
+}
+
+.container {
+  width: 90%;
+  max-width: 700px;
+
+  background: rgba(30, 41, 59, 0.8);
+
+  padding: 30px;
+
+  border-radius: 20px;
+
+  backdrop-filter: blur(10px);
+
+  box-shadow:
+    0 0 20px #38bdf8,
+    0 0 40px rgba(56, 189, 248, 0.3);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+
+  color: #38bdf8;
+
+  font-size: 2rem;
+
+  text-shadow: 0 0 10px #38bdf8;
+}
+
+textarea {
+  width: 100%;
+  height: 140px;
+
+  padding: 15px;
+
+  border: none;
+  outline: none;
+
+  border-radius: 15px;
+
+  background: #1e293b;
+
+  color: white;
+
+  font-size: 1rem;
+
+  resize: none;
+
+  margin-bottom: 20px;
+
+  box-shadow: inset 0 0 10px rgba(255,255,255,0.05);
+}
+
+.language-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  gap: 10px;
+
+  margin-bottom: 20px;
+}
+
+select,
+button {
+  padding: 12px 15px;
+
+  border: none;
+  outline: none;
+
+  border-radius: 12px;
+
+  font-size: 1rem;
+
+  cursor: pointer;
+}
+
+select {
+  flex: 1;
+
+  background: #1e293b;
+  color: white;
+}
+
+#swapBtn {
+  background: #8b5cf6;
+  color: white;
+
+  font-size: 1.2rem;
+
+  transition: 0.3s;
+}
+
+#swapBtn:hover {
+  transform: rotate(180deg);
+}
+
+#translateBtn {
+  width: 100%;
+
+  background: #38bdf8;
+
+  color: black;
+
+  font-weight: 600;
+
+  margin-bottom: 20px;
+
+  transition: 0.3s;
+}
+
+#translateBtn:hover {
+  background: #0ea5e9;
+
+  transform: scale(1.02);
+}
+
+.output-box {
+  background: #1e293b;
+
+  padding: 20px;
+
+  border-radius: 15px;
+
+  min-height: 120px;
+
+  margin-bottom: 20px;
+
+  box-shadow: inset 0 0 10px rgba(255,255,255,0.05);
+}
+
+#outputText {
+  color: #f8fafc;
+
+  line-height: 1.6;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.action-buttons button {
+  flex: 1;
+
+  background: #8b5cf6;
+
+  color: white;
+
+  transition: 0.3s;
+}
+
+.action-buttons button:hover {
+  background: #7c3aed;
+
+  transform: scale(1.03);
+}
+
+body::before {
+
+  content: "";
+
+  position: fixed;
+
+  width: 500px;
+  height: 500px;
+
+  background: #8b5cf6;
+
+  border-radius: 50%;
+
+  top: -150px;
+  left: -150px;
+
+  filter: blur(120px);
+
+  opacity: 0.4;
+
+  z-index: -1;
+}
+
+body::after {
+
+  content: "";
+
+  position: fixed;
+
+  width: 500px;
+  height: 500px;
+
+  background: #38bdf8;
+
+  border-radius: 50%;
+
+  bottom: -150px;
+  right: -150px;
+
+  filter: blur(120px);
+
+  opacity: 0.4;
+
+  z-index: -1;
+}
+
+button {
+  transition: all 0.3s ease;
+}
+
+button:hover {
+
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 0 10px #38bdf8,
+    0 0 20px #38bdf8;
+}
+
+textarea:focus,
+select:focus {
+
+  box-shadow:
+    0 0 10px #38bdf8;
+
+  transition: 0.3s;
+}
